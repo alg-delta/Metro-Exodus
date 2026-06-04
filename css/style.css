@@ -1,0 +1,68 @@
+/* Загальні стилі */
+* {
+    box-sizing: border-box; /* в ширину width та висоту height елемента враховуються рамки border та відступи padding */
+}
+
+.app {
+    font-family: Verdana,Geneva,sans-serif; 
+	position:relative;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.menu{
+  display: flex; 
+  list-style: none;
+  gap:20px;
+  width: 470px;
+  border-style: groove;
+  border-color: rgb(85, 84, 84);
+border-right: 480px;
+    
+}
+
+.menu-li1{
+    font-size: 30px;
+    transition: all 0.5s;
+    color:gray;
+}
+.menu-li1:hover {
+    transform: scale(1.1);
+}
+.menu-li2{
+    font-size: 30px;
+    transition: all 0.5s;
+    color:gray;
+}
+.menu-li2:hover {
+    transform: scale(1.1);
+}
+.menu-li3{
+    font-size: 30px;
+    transition: all 0.5s;
+    color:gray;
+}
+.menu-li3:hover {
+    transform: scale(1.1);
+}
+.info{
+    font-size: 30px;
+    text-align: center;
+}
+body {
+    background-color: white;
+    color:black;
+    transition: 0.3s;
+}
+.dark-theme{
+    background-color: #121212;
+    color: white;
+}
+
+.hhh{
+    border-radius: rgb(19, 203, 172);
+    color:rgb(0, 187, 255)
+}
